@@ -1,4 +1,5 @@
 plugins { id 'com.android.application' }
+
 android {
     namespace 'app.cinelight'
     compileSdk 34
@@ -9,4 +10,4 @@ android {
         versionCode 1
         versionName '1.0'
     }
-}
+} 

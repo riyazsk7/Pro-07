@@ -12,8 +12,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
+      - run: unzip -o CineLight-source*.zip -d project
       - run: gradle assembleDebug
+        working-directory: project
       - uses: actions/upload-artifact@v4
         with:
           name: CineLight-apk
-          path: app/build/outputs/apk/debug/app-debug.apk 
+          path: project/app/build/outputs/apk/debug/app-debug.apk 
